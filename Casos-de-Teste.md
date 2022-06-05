@@ -1,4 +1,9 @@
-![](Pictures/10000000000000F20000010184FB10BE89CDBDB7.png)
+# 1. Casos de Teste
+
+## 1.1 Adicionar Aluno
+
+
+![FluxoAdicionarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074181-7ffcb28a-1a63-44ab-83eb-095623796c02.png)
 
 |                                         |                 |                       |
 | --------------------------------------- | --------------- | --------------------- |
@@ -19,7 +24,7 @@
 | Botão Acionado     | Cadastrar                             | Cadastrar                           | Cadastrar                                        |
 | Pós-condição       | O Sistema emite a carteira de filiado | Erro: dados inválidos, volta início | Erro: dados obrigatórios em branco, volta início |
 
-**Roteiro Cenário 1**
+### **Roteiro Cenário 1**
 
 1.  Estando na tela inicial, selecionar a opção “Cadastrar Aluno” no
     sistema.
@@ -52,7 +57,7 @@
 
 6.  Verificar se o Sistema emite a carteira de filiado.
 
-**Roteiro Cenário 2**
+### **Roteiro Cenário 2**
 
 1.  Estando na tela inicial, selecionar a opção “Cadastrar Aluno” no
     sistema.
@@ -84,7 +89,7 @@
 5.  Sistema retorna mensagem informando para corrigir os dados
     inválidos.
 
-**Roteiro Cenário 3**
+### **Roteiro Cenário 3**
 
 1.  Estando na tela inicial, selecionar a opção “Cadastrar Aluno” no
     sistema.
@@ -116,7 +121,10 @@
 5.  Sistema retorna mensagem informando para preencher os dados
     obrigatórios que estão em branco.
 
-![](Pictures/100000000000009800000101BE5E46F1EE99FCB1.png)
+## 1.2 Buscar Aluno
+
+![fluxoBuscarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074145-5a3e5b0f-6f03-4ae3-8f0b-73a035274e28.png)
+
 
 |                                      |                 |                       |
 | ------------------------------------ | --------------- | --------------------- |
@@ -129,7 +137,7 @@
 | Botão        | Buscar                                        | Buscar                                          |
 | Pós-condição | Sistema encontra registro do aluno encontrado | Sistema envia mensagem de Aluno não encontrado. |
 
-**Roteiro Cenário 1**
+### **Roteiro Cenário 1**
 
 Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 
@@ -145,11 +153,11 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 
 > 
 
-1.  Confirmar o cadastro clicando no botão “Buscar”.
-2.  Verificar se o Sistema retornou o aluno com o nome informado (Luis
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  Verificar se o Sistema retornou o aluno com o nome informado (Luis
     Assis).
 
-**Roteiro Cenário 2**
+### **Roteiro Cenário 2**
 
 1.  Estando na tela inicial, selecionar a opção “Buscar Aluno” no
     sistema.
@@ -163,10 +171,13 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 
 > 
 
-1.  Confirmar o cadastro clicando no botão “Buscar”.
-2.  O sistema deve informar que o Aluno não foi encontrado.
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  O sistema deve informar que o Aluno não foi encontrado.
 
-![](Pictures/10000000000000F200000101C9CD81ADE55D1AE7.png)
+
+## 1.3 Atualizar Aluno
+
+![Untitled Diagram-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074027-4997b854-0597-4612-b4e4-ad9deabb5fe8.png)
 
 |                                         |                 |                       |
 | --------------------------------------- | --------------- | --------------------- |
@@ -182,3 +193,87 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 | Botão Buscar        | não pressionado                | pressionado                    | não pressionado                     | não pressionado                                             |
 | Botão Alterar       | pressionado                    | pressionado                    | pressionado                         | pressionado                                                 |
 | Pós-condição        | Altera as informações do Aluno | Altera as informações do Aluno | Erro: dados inválidos, volta início | Erro: dados obrigatórios não foram fornecidos, volta início |
+
+### **Roteiro Cenário 1**
+**Pré-condição: Aluno com registro FPIJ: 1 cadastrado
+
+1.  Estando na tela inicial, selecionar a opção “Atualizar Aluno” no
+    sistema.
+
+2.  Após a abertura da página de cadastro preencher os dados do Aluno
+    para busca:
+    
+    1.  > Registro FPIJ: 1
+    
+    2.  > nome (manter em branco): ""
+
+> 
+
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  O sistema encontra o Aluno e retorna as informações na página "Atualizar Aluno".
+5.  Alterar o telefone 1 do Aluno com Registro 1 para "4440-6543".
+6.  Confirmar atualização dos dados clicando no botão "Atualizar".
+7.  Sistema deve atualizar as informações do Aluno.
+
+### **Roteiro Cenário 2**
+**Pré-condição: Aluno com nome José Oliveira cadastrado no sistema
+
+1.  Estando na tela inicial, selecionar a opção “Atualizar Aluno” no
+    sistema.
+
+2.  Após a abertura da página de cadastro preencher os dados do Aluno
+    para busca:
+    
+    1.  > Registro FPIJ ( manter em branco): ""
+    
+    2.  > nome : José Oliveira
+
+> 
+
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  O sistema encontra o Aluno e retorna as informações na página "Atualizar Aluno".
+5.  Alterar o telefone 1 do Aluno com Registro 1 para "4422-6540".
+6.  Confirmar atualização dos dados clicando no botão "Atualizar".
+7.  Sistema deve atualizar as informações do Aluno.
+
+### **Roteiro Cenário 3**
+**Pré-condição: Aluno com nome José Oliveira cadastrado no sistema
+
+1.  Estando na tela inicial, selecionar a opção “Atualizar Aluno” no
+    sistema.
+
+2.  Após a abertura da página de cadastro preencher os dados do Aluno
+    para busca:
+    
+    1.  > Registro FPIJ ( manter em branco): ""
+    
+    2.  > nome : José Oliveira
+
+> 
+
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  O sistema encontra o Aluno e retorna as informações na página "Atualizar Aluno".
+5.  Alterar o CPF do Aluno para "1234".
+6.  Confirmar atualização dos dados clicando no botão "Atualizar".
+7.  Sistema deve dar erro de "dados inválidos" retornando ao início.
+
+### **Roteiro Cenário 4**
+**Pré-condição: Aluno com registro FPIJ: 1 cadastrado
+
+1.  Estando na tela inicial, selecionar a opção “Atualizar Aluno” no
+    sistema.
+
+2.  Após a abertura da página de cadastro preencher os dados do Aluno
+    para busca:
+    
+    1.  > Registro FPIJ: 1
+    
+    2.  > nome (manter em branco): ""
+
+> 
+
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  O sistema encontra o Aluno e retorna as informações na página "Atualizar Aluno".
+5.  Alterar o telefone 1 do Aluno com Registro 1 para "".
+6.  Confirmar atualização dos dados clicando no botão "Atualizar".
+7.  Sistema deve retornar erro solicitando o preenchimento dos Dados obrigatórios.

@@ -1,4 +1,4 @@
-## Nome e RA dos Integrantes do grupo;
+## Nome e RA dos Integrantes do grupo
 
 ## Danilo Bizarria |  22.118.001-1
 

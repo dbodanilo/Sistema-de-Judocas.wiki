@@ -222,7 +222,7 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema; 2- O secretário está com o sistema iniciado na tela principal
+Pre-condições / Suposições | 1- O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema; 2- O secretário está com o sistema iniciado na tela principal
 -- | --
 
 
@@ -494,7 +494,8 @@ Pre-condições / Suposições | 1. O secretário está com o sistema iniciado n
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1- Já existem entidades cadastradas no sistema;2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela; 3- O secretário está com o sistema iniciado na tela principal.
+Pre-condições / Suposições | 1- Já existem entidades cadastradas no sistema; 2- O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;  
+ 3- O secretário está com o sistema iniciado na tela principal.
 -- | --
 
 

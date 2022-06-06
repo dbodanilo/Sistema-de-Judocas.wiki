@@ -12,7 +12,7 @@
 | Cenário 2                               | Fluxo Principal | Fluxo Alternativo 6.a |
 | Cenário 3                               | Fluxo Principal | Fluxo Alternativo 6.b |
 
-|                    |                                       |                                     |                                                  |
+| Cenários                   |                1                       |             2                       |       3                                           |
 | ------------------ | ------------------------------------- | ----------------------------------- | ------------------------------------------------ |
 | CPF                | válido                                | inválido                            | não informado                                    |
 | e-mail             | válido                                | válido                              | não informado                                    |
@@ -144,7 +144,7 @@ Pre-condições / Suposições | 1- O secretário está com o sistema iniciado n
 | Cenário 1                            | Fluxo Principal |                       |
 | Cenário 2                            | Fluxo Principal | Fluxo Alternativo 4.a |
 
-|              |                                               |                                                 |
+|        cenários       |                  1                             |                    2                             |
 | ------------ | --------------------------------------------- | ----------------------------------------------- |
 | Botão        | Buscar                                        | Buscar                                          |
 | Pós-condição | Sistema encontra e retorna  registro do aluno | Sistema envia mensagem de Aluno não encontrado. |
@@ -211,7 +211,7 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 | Cenário 3                               | Fluxo Principal | Fluxo Alternativo 6.a |
 | Cenário 4                               | Fluxo Principal | Fluxo Alternativo 6.b |
 
-|                     |                                |                                |                                     |                                                             |
+|         cenários             |                        1        |                   2             |                3                     |        4                                                     |
 | ------------------- | ------------------------------ | ------------------------------ | ----------------------------------- | ----------------------------------------------------------- |
 | Informação Alterada | válido                         | qualquer                       | não informado                       | inválida                                                    |
 | Botão Buscar        | não pressionado                | pressionado                    | não pressionado                     | não pressionado                                             |
@@ -324,7 +324,7 @@ Pre-condições / Suposições | 1- O Secretário sabe o número de registro do 
 | Cenário 1                                | Fluxo Principal |                       |
 | Cenário 2                                | Fluxo Principal | Fluxo Alternativo 4.a |
 
-|              |                                                  |                                                     |
+|      cenários         |                         1                         |                      2                               |
 | ------------ | ------------------------------------------------ | --------------------------------------------------- |
 | Botão        | Buscar                                           | Buscar                                              |
 | Pós-condição | Sistema encontra e retorna registro do professor | Sistema envia mensagem de Professor não encontrado. |
@@ -390,7 +390,7 @@ sistema.
 | Cenário 2                                  | Fluxo Principal | Fluxo Alternativo 5.a |
 | Cenário 3                                  | Fluxo Principal | Fluxo Alternativo 6.b |
 
-|                |                                           |                                     |                                                  |
+|     cenários            |                 1                          |                 2                    |               3                                   |
 | -------------- | ----------------------------------------- | ----------------------------------- | ------------------------------------------------ |
 | Telefone 1     | válido                                    | qualquer                            | não informado                                    |
 | Telefone 2     | válido                                    | qualquer                            | não informado                                    |
@@ -485,7 +485,7 @@ Pre-condições / Suposições | 1. O secretário está com o sistema iniciado n
 | Cenário 1                               | Fluxo Principal |                       |
 | Cenário 2                               | Fluxo Principal | Fluxo Alternativo 4.a |
 
-|              |                                       |                                                    |
+|      cenários         |                   1                    |                              2                      |
 | ------------ | ------------------------------------- | -------------------------------------------------- |
 | Botão        | Buscar                                | Buscar                                             |
 | Pós-condição | Sistema retorna a entidade encontrada | Sistema envia mensagem de Entidade não encontrada. |

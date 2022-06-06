@@ -277,3 +277,108 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 5.  Alterar o telefone 1 do Aluno com Registro 1 para "".
 6.  Confirmar atualização dos dados clicando no botão "Atualizar".
 7.  Sistema deve retornar erro solicitando o preenchimento dos Dados obrigatórios.
+
+## 1.4 Buscar Professor
+
+![FluxoAdicionarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074181-7ffcb28a-1a63-44ab-83eb-095623796c02.png)
+
+|                                          |                 |                       |
+| ---------------------------------------- | --------------- | --------------------- |
+| Tabela de cenários : E5 Buscar Professor |                 |                       |
+| Cenário 1                                | Fluxo Principal |                       |
+| Cenário 2                                | Fluxo Principal | Fluxo Alternativo 4.a |
+
+|              |                                                  |                                                     |
+| ------------ | ------------------------------------------------ | --------------------------------------------------- |
+| Botão        | Buscar                                           | Buscar                                              |
+| Pós-condição | Sistema encontra e retorna registro do professor | Sistema envia mensagem de Professor não encontrado. |
+
+### **Roteiro Cenário 1**
+
+Pré-condição: O professor “Thiago Alcântara” já deve estar cadastrado no
+sistema.
+
+1.  Estando na tela inicial, selecionar a opção “Buscar Professor” no
+    sistema.
+
+2.  Após a abertura da página de cadastro preencher os dados do
+    Professor para busca:
+    
+    1.  > Registro FPIJ ( manter em branco): ””
+    
+    2.  > nome: Thiago Alcântara
+
+> 
+
+1.  Confirmar o cadastro clicando no botão “Buscar”.
+2.  Verificar se o Sistema retornou os registros do professor com o nome
+    informado (Thiago Alcântara).
+
+### **Roteiro Cenário 2**
+
+1.  Estando na tela inicial, selecione a opção “Buscar Professor” no
+    sistema.
+
+2.  Após a abertura da página de cadastro preencher os dados do
+    Professor para busca:
+    
+    1.  > Registro FPIJ ( manter em branco): ””
+    
+    2.  > nome: Manuela Silva
+
+> 
+
+1.  Confirmar o cadastro clicando no botão “Buscar”.
+2.  O sistema deve informar que o professor não foi encontrado.
+
+## 1.5 Buscar Entidade
+
+![FluxoAdicionarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074181-7ffcb28a-1a63-44ab-83eb-095623796c02.png)
+
+|                                         |                 |                       |
+| --------------------------------------- | --------------- | --------------------- |
+| Tabela de cenários : E8 Buscar Entidade |                 |                       |
+| Cenário 1                               | Fluxo Principal |                       |
+| Cenário 2                               | Fluxo Principal | Fluxo Alternativo 4.a |
+
+|              |                                       |                                                    |
+| ------------ | ------------------------------------- | -------------------------------------------------- |
+| Botão        | Buscar                                | Buscar                                             |
+| Pós-condição | Sistema retorna a entidade encontrada | Sistema envia mensagem de Entidade não encontrada. |
+
+### **Roteiro Cenário 1**
+
+Pré-condição: A entidade “Academia RedShark” já deve estar cadastrada no
+sistema.
+
+1.  Estando na tela inicial, selecionar a opção “Buscar Aluno” no
+    sistema.
+2.  Após a abertura da página de cadastro preencher os dados do Aluno
+    para busca:
+
+> 
+
+1.  1.  > nome: Academia RedShark
+
+> 
+
+1.  Confirmar o cadastro clicando no botão “Buscar”.
+2.  Verificar se o Sistema conseguiu encontrar e retornar as informaçoes
+    da entidade “Academia RedShark”.
+
+### **Roteiro Cenário 2**
+
+1.  Estando na tela inicial, selecionar a opção “Buscar Aluno” no
+    sistema.
+2.  Após a abertura da página de cadastro preencher os dados do Aluno
+    para busca:
+
+> 
+
+1.  1.  > nome: Academia BlueFitness
+
+> 
+
+1.  Confirmar o cadastro clicando no botão “Buscar”.
+2.  Sistema deve retornar mensagem informando não ter encontrado a
+    entidade com o nome “Academia BlueFitness”.

@@ -440,29 +440,24 @@ sistema.
 2.  Após a abertura da página de cadastro preencher os dados do Aluno
     para busca:
 
-> 
-
   1.  > nome: Academia RedShark
 
 > 
 
-1.  Confirmar o cadastro clicando no botão “Buscar”.
-2.  Verificar se o Sistema conseguiu encontrar e retornar as informaçoes
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  Verificar se o Sistema conseguiu encontrar e retornar as informaçoes
     da entidade “Academia RedShark”.
 
 ### **Roteiro Cenário 2**
 
 1.  Estando na tela inicial, selecionar a opção “Buscar Aluno” no
     sistema.
-2.  Após a abertura da página de cadastro preencher os dados do Aluno
+2.  Após a abertura da página de cadastro preencher o nome da Entidade
     para busca:
 
+    1.  > entidade (manter em branco): Academia BlueFitness
 > 
 
-  1.  > nome: Academia BlueFitness
-
-> 
-
-1.  Confirmar o cadastro clicando no botão “Buscar”.
-2.  Sistema deve retornar mensagem informando não ter encontrado a
+3.  Confirmar o cadastro clicando no botão “Buscar”.
+4.  Sistema deve retornar mensagem informando não ter encontrado a
     entidade com o nome “Academia BlueFitness”.

@@ -181,7 +181,7 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 
 |                                         |                 |                       |
 | --------------------------------------- | --------------- | --------------------- |
-| Tabela de cenários : E2 Atualizar Aluno |                 |                       |
+| Tabela de cenários : E3 Atualizar Aluno |                 |                       |
 | Cenário 1                               | Fluxo Principal |                       |
 | Cenário 2                               | Fluxo Principal | Fluxo Alternativo 3.a |
 | Cenário 3                               | Fluxo Principal | Fluxo Alternativo 6.a |

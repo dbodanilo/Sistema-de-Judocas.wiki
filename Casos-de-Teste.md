@@ -440,8 +440,7 @@ sistema.
 2.  Após a abertura da página de cadastro preencher os dados do Aluno
     para busca:
 
-  1.  > nome: Academia RedShark
-
+    1.  > nome: Academia RedShark
 > 
 
 3.  Confirmar o cadastro clicando no botão “Buscar”.

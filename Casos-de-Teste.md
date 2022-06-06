@@ -392,8 +392,10 @@ sistema.
 
 |     cenários            |                 1                          |                 2                    |               3                                   |
 | -------------- | ----------------------------------------- | ----------------------------------- | ------------------------------------------------ |
-| Telefone 1     | válido                                    | qualquer                            | não informado                                    |
-| Telefone 2     | válido                                    | qualquer                            | não informado                                    |
+| Entidade       | válido                                    | válido                              | não informado                                    |
+| Cnpj           | válido                                    | inválido                            | não informado                                    |
+| Telefone 1     | válido                                    | inválido                            | não informado                                    |
+| Telefone 2     | válido                                    | inválido                            | não informado                                    |
 | Botão Acionado | Cadastrar                                 | Cadastrar                           | Cadastrar                                        |
 | Pós-condição   | O Sistema confirma o cadastro da entidade | Erro: dados inválidos, volta início | Erro: dados obrigatórios em branco, volta início |
 

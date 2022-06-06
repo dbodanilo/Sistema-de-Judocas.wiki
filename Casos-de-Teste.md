@@ -135,7 +135,7 @@
 |              |                                               |                                                 |
 | ------------ | --------------------------------------------- | ----------------------------------------------- |
 | Botão        | Buscar                                        | Buscar                                          |
-| Pós-condição | Sistema encontra registro do aluno encontrado | Sistema envia mensagem de Aluno não encontrado. |
+| Pós-condição | Sistema encontra e retorna  registro do aluno | Sistema envia mensagem de Aluno não encontrado. |
 
 ### **Roteiro Cenário 1**
 

@@ -28,7 +28,7 @@
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal.\n2. A taxa de filiação já foi paga;
+Pre-condições / Suposições | 1- O secretário está com o sistema iniciado na tela principal.;  2- A taxa de filiação já foi paga;
 -- | --
 
 
@@ -153,9 +153,7 @@ Pre-condições / Suposições | 1. O secretário está com o sistema iniciado n
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. Já existem alunos cadastrados no sistema;
-2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;
-3. O secretário está com o sistema iniciado na tela principal.
+Pre-condições / Suposições | 1- Já existem alunos cadastrados no sistema.; 2- O secretário já sabe qual aluno vai buscar e algumas dados sobre ele.; 3- O secretário está com o sistema iniciado na tela principal.
 -- | --
 
 
@@ -224,8 +222,7 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema;
-2. O secretário está com o sistema iniciado na tela principal
+Pre-condições / Suposições | 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema; 2- O secretário está com o sistema iniciado na tela principal
 -- | --
 
 
@@ -336,9 +333,7 @@ Pre-condições / Suposições | 1. O Secretário sabe o número de registro do 
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. Já existem professores cadastrados no sistema;
-2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;
-3. O secretário está com o sistema iniciado na tela principal.
+Pre-condições / Suposições | 1- Já existem professores cadastrados no sistema; 2- O secretário já sabe qual professor vai buscar e algumas dados sobre ele; 3- O secretário está com o sistema iniciado na tela principal.
 -- | --
 
 
@@ -499,7 +494,7 @@ Pre-condições / Suposições | 1. O secretário está com o sistema iniciado n
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. Já existem entidades cadastradas no sistema;2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;3. O secretário está com o sistema iniciado na tela principal.
+Pre-condições / Suposições | 1- Já existem entidades cadastradas no sistema;2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela; 3- O secretário está com o sistema iniciado na tela principal.
 -- | --
 
 

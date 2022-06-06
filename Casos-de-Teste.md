@@ -331,7 +331,91 @@ sistema.
 1.  Confirmar o cadastro clicando no botão “Buscar”.
 2.  O sistema deve informar que o professor não foi encontrado.
 
-## 1.5 Buscar Entidade
+## 1.6 Adicionar Entidade
+
+![addEntidade-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172078467-66b5eb9c-0b20-4257-a0ea-bf448ef22a87.png)
+
+|                                            |                 |                       |
+| ------------------------------------------ | --------------- | --------------------- |
+| Tabela de cenários : E7 Adicionar Entidade |                 |                       |
+| Cenário 1                                  | Fluxo Principal |                       |
+| Cenário 2                                  | Fluxo Principal | Fluxo Alternativo 5.a |
+| Cenário 3                                  | Fluxo Principal | Fluxo Alternativo 6.b |
+
+|                |                                           |                                     |                                                  |
+| -------------- | ----------------------------------------- | ----------------------------------- | ------------------------------------------------ |
+| Telefone 1     | válido                                    | qualquer                            | não informado                                    |
+| Telefone 2     | válido                                    | qualquer                            | não informado                                    |
+| Botão Acionado | Cadastrar                                 | Cadastrar                           | Cadastrar                                        |
+| Pós-condição   | O Sistema confirma o cadastro da entidade | Erro: dados inválidos, volta início | Erro: dados obrigatórios em branco, volta início |
+
+### **Roteiro Cenário 1**
+
+1.  Estando na tela inicial, selecione a opção “Cadastrar Entidade” no
+    sistema.
+
+2.  Digitar os dados para cadastro do aluno:
+    
+    1.  > entidade: Academia RedShark
+    
+    2.  > CNPJ: 44.776.658/0001-65
+    
+    3.  > Telefone 1: 4722-8966
+    
+    4.  > Telefone 2: 8762-0021
+
+> 
+
+1.  Confirmar o cadastro clicando no botão “Cadastrar”.
+2.  Verificar se o Sistema está validando corretamente os dados.
+3.  Verificar se o cadastro foi concluído.
+4.  Sistema confirma o cadastro enviando uma mensagem.
+
+### **Roteiro Cenário 2**
+
+1.  Estando na tela inicial, selecionar a opção “Cadastrar Aluno” no
+    sistema.
+
+2.  Digitar os dados para cadastro do aluno:
+    
+    1.  > entidade: Academia RedShark
+    
+    2.  > CNPJ: banana
+    
+    3.  > Telefone 1: 4722-8966
+    
+    4.  > Telefone 2: 8762-0021
+
+3.  Confirmar o cadastro clicando no botão “Cadastrar”.
+
+4.  Verificar se o Sistema está validando corretamente os dados.
+
+5.  Sistema retorna mensagem informando para corrigir os dados
+    inválidos(CNPJ: banana).
+
+### **Roteiro Cenário 3**
+
+1.  Estando na tela inicial, selecionar a opção “Cadastrar Aluno” no
+    sistema.
+
+2.  Digitar os dados para cadastro do aluno:
+    
+    1.  > entidade (manter em branco): “”
+    
+    2.  > CNPJ (manter em branco): “”
+    
+    3.  > Telefone 1 (manter em branco): “”
+    
+    4.  > Telefone 2 (manter em branco): “”
+
+3.  Confirmar o cadastro clicando no botão “Cadastrar”.
+
+4.  Verificar se o Sistema está validando corretamente os dados.
+
+5.  Sistema retorna mensagem informando para preencher os dados
+    obrigatórios que estão em branco.
+
+## 1.6 Buscar Entidade
 
 ![fluxoBuscarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074145-5a3e5b0f-6f03-4ae3-8f0b-73a035274e28.png)
 

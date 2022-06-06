@@ -28,8 +28,7 @@
 <body>
 <!--StartFragment-->
 
-Pre-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal.
-2. A taxa de filiação já foi paga;
+Pre-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal.\n2. A taxa de filiação já foi paga;
 -- | --
 
 

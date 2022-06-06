@@ -24,6 +24,19 @@
 | Botão Acionado     | Cadastrar                             | Cadastrar                           | Cadastrar                                        |
 | Pós-condição       | O Sistema emite a carteira de filiado | Erro: dados inválidos, volta início | Erro: dados obrigatórios em branco, volta início |
 
+<html>
+<body>
+<!--StartFragment-->
+
+Pre-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal.
+2. A taxa de filiação já foi paga;
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 ### **Roteiro Cenário 1**
 
 1.  Estando na tela inicial, selecionar a opção “Cadastrar Aluno” no
@@ -137,6 +150,20 @@
 | Botão        | Buscar                                        | Buscar                                          |
 | Pós-condição | Sistema encontra e retorna  registro do aluno | Sistema envia mensagem de Aluno não encontrado. |
 
+<html>
+<body>
+<!--StartFragment-->
+
+Pre-condições / Suposições | 1. Já existem alunos cadastrados no sistema;
+2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele;
+3. O secretário está com o sistema iniciado na tela principal.
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 ### **Roteiro Cenário 1**
 
 Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
@@ -193,6 +220,19 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 | Botão Buscar        | não pressionado                | pressionado                    | não pressionado                     | não pressionado                                             |
 | Botão Alterar       | pressionado                    | pressionado                    | pressionado                         | pressionado                                                 |
 | Pós-condição        | Altera as informações do Aluno | Altera as informações do Aluno | Erro: dados inválidos, volta início | Erro: dados obrigatórios não foram fornecidos, volta início |
+
+<html>
+<body>
+<!--StartFragment-->
+
+Pre-condições / Suposições | 1. O Secretário sabe o número de registro do Aluno na Federação, ou sabe outras informações para que possa localizá-lo no sistema;
+2. O secretário está com o sistema iniciado na tela principal
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 ### **Roteiro Cenário 1**
 **Pré-condição: Aluno com registro FPIJ: 1 cadastrado
@@ -293,6 +333,20 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 | Botão        | Buscar                                           | Buscar                                              |
 | Pós-condição | Sistema encontra e retorna registro do professor | Sistema envia mensagem de Professor não encontrado. |
 
+<html>
+<body>
+<!--StartFragment-->
+
+Pre-condições / Suposições | 1. Já existem professores cadastrados no sistema;
+2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele;
+3. O secretário está com o sistema iniciado na tela principal.
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 ### **Roteiro Cenário 1**
 
 Pré-condição: O professor “Thiago Alcântara” já deve estar cadastrado no
@@ -348,6 +402,18 @@ sistema.
 | Telefone 2     | válido                                    | qualquer                            | não informado                                    |
 | Botão Acionado | Cadastrar                                 | Cadastrar                           | Cadastrar                                        |
 | Pós-condição   | O Sistema confirma o cadastro da entidade | Erro: dados inválidos, volta início | Erro: dados obrigatórios em branco, volta início |
+
+<html>
+<body>
+<!--StartFragment-->
+
+Pre-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal.
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 ### **Roteiro Cenário 1**
 
@@ -429,6 +495,18 @@ sistema.
 | ------------ | ------------------------------------- | -------------------------------------------------- |
 | Botão        | Buscar                                | Buscar                                             |
 | Pós-condição | Sistema retorna a entidade encontrada | Sistema envia mensagem de Entidade não encontrada. |
+
+<html>
+<body>
+<!--StartFragment-->
+
+Pre-condições / Suposições | 1. Já existem entidades cadastradas no sistema;2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;3. O secretário está com o sistema iniciado na tela principal.
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 ### **Roteiro Cenário 1**
 

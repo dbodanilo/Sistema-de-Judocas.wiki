@@ -280,7 +280,7 @@ Pré-condição: O aluno Luis Assis já deve estar cadastrado no sistema.
 
 ## 1.4 Buscar Professor
 
-![FluxoAdicionarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074181-7ffcb28a-1a63-44ab-83eb-095623796c02.png)
+![fluxoBuscarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074145-5a3e5b0f-6f03-4ae3-8f0b-73a035274e28.png)
 
 |                                          |                 |                       |
 | ---------------------------------------- | --------------- | --------------------- |
@@ -333,7 +333,7 @@ sistema.
 
 ## 1.5 Buscar Entidade
 
-![FluxoAdicionarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074181-7ffcb28a-1a63-44ab-83eb-095623796c02.png)
+![fluxoBuscarAluno-Page-1 drawio](https://user-images.githubusercontent.com/69877795/172074145-5a3e5b0f-6f03-4ae3-8f0b-73a035274e28.png)
 
 |                                         |                 |                       |
 | --------------------------------------- | --------------- | --------------------- |
@@ -358,7 +358,7 @@ sistema.
 
 > 
 
-1.  1.  > nome: Academia RedShark
+  1.  > nome: Academia RedShark
 
 > 
 
@@ -375,7 +375,7 @@ sistema.
 
 > 
 
-1.  1.  > nome: Academia BlueFitness
+  1.  > nome: Academia BlueFitness
 
 > 
 
